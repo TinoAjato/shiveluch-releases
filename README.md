@@ -4,4 +4,4 @@
 
 Актуальные сборки приложения для ЛАРП-игр по вселенной S.T.A.L.K.E.R.
 
-[Скачать последнюю версию](https://github.com/TinoAjato/shiveluch-releases/releases/latest/download/Shiveluch.apk)
+[Скачать последнюю версию](https://github.com/TinoAjato/shiveluch-releases/releases/latest)
